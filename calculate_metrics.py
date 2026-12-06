@@ -10,7 +10,7 @@ def parse_themes(text):
     return [t.strip() for t in text.split(',') if t.strip()]
 
 print("Загружаем данные...")
-labeled = pd.read_csv("labeled_45.csv")
+labeled = pd.read_csv("labeled_45_multi.csv")
 labeled['true_list'] = labeled['true_themes'].apply(parse_themes)
 
 print("\n=== 1. ОЦЕНКА ТОЧНОСТИ (F1-score) ===")
